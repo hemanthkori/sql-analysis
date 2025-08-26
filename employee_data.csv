@@ -1,0 +1,11 @@
+employee_id,department,salary,years_at_company
+1,Sales,55000,2
+2,Sales,62000,3
+3,HR,50000,1
+4,HR,52000,4
+5,IT,70000,5
+6,IT,68000,3
+7,Marketing,45000,2
+8,Marketing,47000,1
+9,Finance,75000,6
+10,Finance,73000,4
